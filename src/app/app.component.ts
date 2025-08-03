@@ -1,10 +1,12 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { NgxPaginationModule } from 'ngx-pagination';
+import { ProductComponent } from "./product/product.component";
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
+  imports: [ProductComponent, NgxPaginationModule, CommonModule],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })

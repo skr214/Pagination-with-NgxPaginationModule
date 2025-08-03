@@ -1,0 +1,4 @@
+<li *ngFor="let x of genNumbers | paginate:{itemsPerPage:rowCount, currentPage:page}">
+    <span>Product {{x}} is in stock</span>
+</li>
+<pagination-controls (pageChange)="pageChanged($event)"></pagination-controls>
